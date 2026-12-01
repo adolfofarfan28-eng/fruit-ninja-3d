@@ -1,0 +1,6 @@
+{
+  "name": "FRUIT NINJA 3D",
+  "description": "Videojuego arcade 3D desarrollado con React, TypeScript y Three.js donde cortas frutas voladoras y evitas bombas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
